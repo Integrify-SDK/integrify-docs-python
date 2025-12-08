@@ -39,8 +39,7 @@
 
 **Dokumentasiya**: [https://integrify.mmzeynalli.dev](https://integrify.mmzeynalli.dev)
 
-**Kod**: [https://github.com/mmzeynalli/Integrify-SDK/repositories](https://github.com/mmzeynalli/Integrify-SDK/repositories)
-
+**Kod**: [https://github.com/orgs/Integrify-SDK/repositories](https://github.com/orgs/Integrify-SDK/repositories)
 ---
 
 ## Əsas özəlliklər { #main-features }
