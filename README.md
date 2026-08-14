@@ -1,3 +1,5 @@
+# THIS PROJECT IS ARCHIVED. EVERYTHING IS MOVED TO [THIS REPO](https://github.com/integrify-sdk/integrify-python)
+
 <p align="center">
   <a href="https://integrify.mmzeynalli.dev/"><img width="400" src="https://raw.githubusercontent.com/Integrify-SDK/integrify-docs-python/main/docs/az/docs/assets/integrify.png" alt="Integrify"></a>
 </p>
